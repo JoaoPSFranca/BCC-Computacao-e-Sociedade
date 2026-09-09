@@ -1,0 +1,10 @@
+A utilização de Inteligências Artificiais tem sido cada vez mais comum em diversas áreas, desde áreas do entretenimento até áreas de Cyber Segurança. 
+
+## Indústria do Entretenimento
+Atualmente, a Inteligência Artificial tem tido um grande impacto no desenvolvimento de produtos voltados para o entretenimento como podemos ver músicas, imagens, campanhas de RPG e diversas outras áreas. Esse assunto tem tido diversas discussões na internet. Apesar dessa abordagem permitir a criação de conteúdos em massa e dar a possibilidade de pessoas com ideias, mas que possuiam diversas dificuldades de execução. Porém, por outro lado, temos a questão da terceirização do processo criativo, o que faz com que haja muitos problemas com a função do ser humano no meio da tecnologia.
+
+## Terceirização Cognitiva
+Seguindo esta ideia, temos a questão da hipermediação do meio, a utilização cada vez mais frequente da Inteligência Artificial e outros aparelhos eletrônicos têm feito com que haja uma diminuição no processo cognitivo do ser humano. Podemos ver isso claramente com tarefas simples, por exemplo a utilização do GPS, onde atualmente, a maioria utiliza o GPS mesmo quando já sabem o caminho. E, atualmente, o mesmo está acontecendo com a utilização desenfreada da Inteligência Artificial, terceirizando não mais uma tarefa específica, mas todo o processo de entendimento, avaliação e análise crítica, trazendo riscos cada vez piores à saúde mental.
+
+## Segurança
+Na atualidade, os ataques cibernéticos estão ficando cada vez mais complexos e persistentes com a utilização da Inteligência Artificias, aumentando o volume e diversidade de ataques, além de os fazer ser mais adaptaveis. Por outro lado, temos muitos esforços por parte das empresas em questão de segurança para tentar lidar com esse volume de máquina vs humano.
