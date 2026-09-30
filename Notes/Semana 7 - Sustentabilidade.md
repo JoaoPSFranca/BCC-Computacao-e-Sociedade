@@ -1,0 +1,4 @@
+O termo sustentabilidade se perdeu com o tempo, passando por diversas quebras de sentido, fazendo com que passasse a significar tudo, logo não quer dizer nada. Sustentabilidade significa poder se sustentar com o passar do tempo, porém, essa é uma definição muito vaga, sem profundidade. O maior problema do uso dessa palavra na atualidade é que "qualquer coisa" ganha o título de sustentável se for sustentável em apenas um aspecto, ignorando todos os outros aspectos.
+
+Em termos humanos, ser sustentável se trata de "respeitar a sua parte", não utilizar mais recursos do que o estipulado. Porém, essa questão de "parte estipulada" é complicada, é muito difícil dosar o quanto estamos consumindo e até que ponto esse consumo está indo além do que é a nossa parte estipulada. Por este motivo, é necessário se policiar mais.
+
