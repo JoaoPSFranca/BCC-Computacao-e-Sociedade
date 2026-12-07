@@ -1,0 +1,9 @@
+O mercado de trabalho, quando visto pelo âmbito dos gêneros, possui uma grande discrepância em seus setores. Com base nisso, podemos destacar dois pontos claros:
+- As mulheres tendem a assumir tarefas de cuidado, delicadeza, atenção, estética ou manuais, como artesanato, enfermaria, moda, arquitetura, entre outros. Além disso, na parte acadêmica, são mais voltada para áreas mais humanas e abstratas como letras, pedagogia, entre outros.
+- Por outro lado, os homens tendem a assumir tarefas mais brutas, que exijam força e rapidez, por exemplo, construção e esportes. Do ponto de vista acadêmico, os homens têm uma alta tendências a áreas de exatas e lógicas como matemática, física e química.
+
+Esse tipo de comportamento se estende por todo o âmbito profissional, incluindo a computação, onde há uma parcela absurda de homens em relação a mulheres, chegando a passar de 90% em alguns casos. 
+
+Diante desse comportamento, é de suma importância que, a área da computação como um todo, acolha essas mulheres, traga incentivos, realize programas de introdução e tenha novas formas de acolher e atrair cada vez mais mulheres para esse meio. Por ser uma área "nova" para o público em geral, isso se torna uma tarefa ainda mais importante de se pensar já desde o começo.
+
+A criação da diversidade no ambiente da computação é de suma importância não apenas para temas relacionados a cultura feminina, mas também abrir novos horizontes e formas de pensar para auxiliar no desenvolvimento de novas tecnologias que possam ser feitas para abrigar a todos. Quanto maior a pluralidade em um ambiente, mais diversas se tornam as ideias e os produtos finais.
